@@ -1,0 +1,59 @@
+
+    .body {
+      margin: 0;
+      padding: 0;
+    }
+    /* Navbar */
+.navbar {
+  position: static;
+  width: 100%;
+  background-color: pink;
+  padding: 15px;
+}
+
+    /* first section */
+ .carousel-inner{
+  margin-top: 50px;
+  height: 550px;
+ }
+    /* secound section */
+    .container{
+      margin-top: 100px;
+    }
+    .image {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    /* third section*/
+    .card {
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .text-center{
+      margin-top: 200px;
+    }
+    
+    /* final section */
+    .final-section {
+      margin-top: 100px;
+      background-color: #0f1c3f;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .final-section h2 {
+      margin-bottom: 20px;
+    }
+    .final-section .btn {
+      background: pink;
+      color: #fff;
+      margin-top: 15px;
+    }
+    .final-cards .card {
+      margin-bottom: 15px;
+      border: none;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
